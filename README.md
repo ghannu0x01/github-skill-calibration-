@@ -74,3 +74,30 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
 ## License
 
 This project is intended for educational and demonstration purposes.
+
+# Project status 
+## Current status: Active Development
+
+## About This Repository
+
+This is a demonstration repository created by practice Github collaborations, version control, and software development workflows.
+
+# Current Development Activities
+- Maintaining project documentation
+- Improving repository organization
+- Practicing Git branching and collaboration 
+- Managing changes through pull requests
+
+# Project Information
+
+| Atrribute | Details |
+|---|---|
+| Project Type | Demonstration |
+| Development Status | Active |
+| Version Control | Git |
+| Platform | Github |
+
+# Contribution
+Contributions are welcome. Please review CONTRIBUTING.md before submitting changes.
+
+
